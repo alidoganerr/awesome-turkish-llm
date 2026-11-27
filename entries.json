@@ -1,0 +1,108 @@
+[
+ {"section": "Models", "items": [
+  ["https://huggingface.co/ytu-ce-cosmos/Turkish-Gemma-9b-T1", "9B, built on Gemma 2"],
+  ["https://huggingface.co/ytu-ce-cosmos/Turkish-Gemma-4b-T1-Scout", "4B, built on Gemma 3"],
+  ["https://huggingface.co/ytu-ce-cosmos/Turkish-Llama-8b-DPO-v0.1", "8B Llama 3 model with DPO tuning"],
+  ["https://huggingface.co/Trendyol/Trendyol-LLM-8B-T1", "8B, built on Qwen3"],
+  ["https://huggingface.co/Trendyol/Trendyol-LLM-Asure-12B", "12B image and text model, built on Gemma 3"],
+  ["https://huggingface.co/vngrs-ai/Kumru-2B", "2B model from VNGRS"],
+  ["https://huggingface.co/newmindai/Mecellem-Qwen3-1.7B-TR", "1.7B legal-domain model, built on Qwen3"],
+  ["https://huggingface.co/AlicanKiraz0/Mizan-27B-Turkish-Legal-LLM-Q4_K_M-GGUF", "27B legal-domain model in GGUF, built on Qwen3.6"],
+  ["https://huggingface.co/WiroAI/OpenR1-Qwen-7B-Turkish", "7B reasoning model, built on Qwen2.5"],
+  ["https://huggingface.co/TURKCELL/Turkcell-LLM-7b-v1", "7B chat model from Turkcell"],
+  ["https://huggingface.co/KOCDIGITAL/Kocdigital-LLM-8b-v0.1", "8B model from Koç Digital"],
+  ["https://huggingface.co/asafaya/kanarya-2b", "2B GPT-J model pretrained on Turkish"],
+  ["https://huggingface.co/boun-tabi-LMG/TURNA", "Language model from Boğaziçi University"]
+ ]},
+ {"section": "Embeddings and rerankers", "items": [
+  ["https://huggingface.co/ytu-ce-cosmos/modernbert-tr-embed", "Sentence embeddings on a Turkish ModernBERT"],
+  ["https://huggingface.co/ytu-ce-cosmos/modernbert-tr-reranker", "Reranker on the same ModernBERT"],
+  ["https://huggingface.co/ytu-ce-cosmos/turkish-e5-large", "Retrieval embeddings, built on multilingual E5"],
+  ["https://huggingface.co/ytu-ce-cosmos/turkish-colbert", "ColBERT-style late-interaction retrieval"],
+  ["https://huggingface.co/newmindai/Mursit-Large-TR-Retrieval", "Retrieval embeddings from newmindai"],
+  ["https://huggingface.co/Trendyol/TY-ecomm-embed-multilingual-base-v1.2.0", "E-commerce embeddings, built on gte-multilingual"],
+  ["https://huggingface.co/boun-tabilab/TabiBERT", "Encoder model from Boğaziçi University"],
+  ["https://huggingface.co/dbmdz/bert-base-turkish-cased", "Turkish BERT, the usual baseline"],
+  ["https://huggingface.co/BAAI/bge-m3", "Multilingual embeddings that include Turkish"],
+  ["https://huggingface.co/intfloat/multilingual-e5-large", "Multilingual embeddings that include Turkish"]
+ ]},
+ {"section": "Speech", "items": [
+  ["https://huggingface.co/Trendyol/Trendyol-TTS", "Text to speech, built on VoxCPM2"],
+  ["https://huggingface.co/coqui/XTTS-v2", "Multilingual text to speech with voice cloning; Turkish is one of its languages"],
+  ["https://huggingface.co/facebook/mms-tts-tur", "Turkish text to speech from Meta's MMS"],
+  ["https://huggingface.co/turkmedstt/whisper-large-v3-turkish-general", "Whisper large-v3 fine-tuned on Turkish"],
+  ["https://huggingface.co/selimc/whisper-large-v3-turbo-turkish", "Whisper large-v3 turbo fine-tuned on Turkish"],
+  ["https://huggingface.co/openai/whisper-large-v3", "Multilingual speech recognition, the base of the two above"],
+  ["https://huggingface.co/spaces/ysdede/turkish_asr_leaderboard", "Compares Turkish speech recognition models"],
+  ["https://huggingface.co/datasets/issai/Turkish_Speech_Corpus", "Turkish speech corpus"]
+ ]},
+ {"section": "Benchmarks and leaderboards", "items": [
+  ["https://huggingface.co/spaces/KUIS-AI/Cetvel", "Leaderboard for understanding, generation and cultural knowledge"],
+  ["https://huggingface.co/spaces/TurkBench/TurkBench", "Benchmark and leaderboard for Turkish LLMs"],
+  ["https://huggingface.co/datasets/AYueksel/TurkishMMLU", "MMLU-style multiple-choice questions"],
+  ["https://huggingface.co/spaces/alibayram/turkish_mmlu_leaderboard", "Leaderboard on a Turkish MMLU set"],
+  ["https://huggingface.co/spaces/newmindai/Mizan", "Results for embedding models"],
+  ["https://huggingface.co/datasets/ytu-ce-cosmos/gsm8k_tr", "GSM8K in Turkish"],
+  ["https://huggingface.co/datasets/ytu-ce-cosmos/gpqa-extended_tr", "GPQA extended in Turkish"],
+  ["https://huggingface.co/datasets/bezir/IFEval_tr", "IFEval in Turkish"],
+  ["https://huggingface.co/datasets/CohereLabs/Global-MMLU", "MMLU in many languages, Turkish included"],
+  ["https://github.com/saidsurucu/TRLawBench", "Questions on Turkish law"]
+ ]},
+ {"section": "Datasets", "items": [
+  ["https://huggingface.co/datasets/ytu-ce-cosmos/Cosmos-Turkish-Corpus-v1.0", "Turkish pretraining corpus"],
+  ["https://huggingface.co/datasets/HuggingFaceFW/fineweb-2", "Multilingual web text; Turkish is the tur_Latn subset"],
+  ["https://huggingface.co/datasets/HPLT/HPLT2.0_cleaned", "Multilingual web text with a Turkish subset"],
+  ["https://huggingface.co/datasets/vngrs-ai/vngrs-web-corpus", "Turkish web corpus"],
+  ["https://huggingface.co/datasets/turkish-nlp-suite/InstrucTurca", "Turkish instruction data"],
+  ["https://huggingface.co/datasets/CohereLabs/aya_dataset", "Human-written instructions in many languages, Turkish included"],
+  ["https://huggingface.co/datasets/WiroAI/dolphin-r1-turkish", "Reasoning traces in Turkish"],
+  ["https://huggingface.co/datasets/Metin/WikiRAG-TR", "Questions over Turkish Wikipedia, for RAG"],
+  ["https://huggingface.co/datasets/boun-tabi/squad_tr", "SQuAD in Turkish"],
+  ["https://huggingface.co/datasets/mteb/turkish-rag-eval", "RAG evaluation set"]
+ ]},
+ {"section": "Libraries", "items": [
+  ["https://github.com/ahmetaa/zemberek-nlp", "Java NLP toolkit for Turkish"],
+  ["https://github.com/obulat/zeyrek", "Morphological analyzer for Python, ported from Zemberek"],
+  ["https://github.com/vngrs-ai/vnlp", "Python NLP tools from VNGRS"],
+  ["https://github.com/StarlangSoftware/TurkishMorphologicalAnalysis", "Morphological analysis, with ports to several languages"],
+  ["https://github.com/turkish-nlp-suite/turkish-spacy-models", "spaCy pipelines for Turkish"],
+  ["https://github.com/boun-tabi-LMG/turkish-lm-tuner", "Fine-tuning and evaluation toolkit for Turkish models"],
+  ["https://github.com/stefan-it/turkish-bert", "Turkish BERT, ELECTRA, ConvBERT and T5 models"]
+ ]},
+ {"section": "MCP servers", "items": [
+  ["https://github.com/saidsurucu/borsa-mcp", "Stock and fund data, Borsa Istanbul included"],
+  ["https://github.com/saidsurucu/yoktez-mcp", "YÖK national thesis database"],
+  ["https://github.com/saidsurucu/ihale-mcp", "Government tenders"],
+  ["https://github.com/saidsurucu/yokatlas-mcp", "YÖK Atlas university program data"],
+  ["https://github.com/saidsurucu/literatur-mcp", "Journal articles from DergiPark"],
+  ["https://github.com/saidsurucu/yargi-mcp", "Turkish legal databases"]
+ ]},
+ {"section": "Skills and writing", "items": [
+  ["https://github.com/yucezerey/turkish-anti-ai-skill", "Finds AI patterns, translationese and spelling errors in Turkish text"],
+  ["https://github.com/bushrabeg/turkce-humanizer", "Claude skill that removes AI patterns from Turkish text"],
+  ["https://github.com/oguzhankayan/turkish-native", "Skill for natural Turkish without translationese"],
+  ["https://github.com/saidsurucu/turkce-imla-skill", "Spelling and grammar check"],
+  ["https://github.com/saidsurucu/dergipark-skill", "Search DergiPark"],
+  ["https://github.com/saidsurucu/trdizin-skill", "Search TR Dizin"],
+  ["https://github.com/komunite/kalfa", "Claude Code agents and skills in Turkish"],
+  ["https://github.com/alidoganerr/yapay-zeka-turkcesi", "Guide to AI patterns in Turkish writing, with examples"],
+  ["https://github.com/alidoganerr/tells", "CLI that flags AI writing patterns in English and Turkish"]
+ ]},
+ {"section": "Papers", "items": [
+  ["https://arxiv.org/abs/2204.05042", ""],
+  ["https://arxiv.org/abs/2404.17336", ""],
+  ["https://arxiv.org/abs/2407.12402", ""],
+  ["https://arxiv.org/abs/2504.09714", ""],
+  ["https://arxiv.org/abs/2508.14292", ""],
+  ["https://arxiv.org/abs/2508.16431", ""],
+  ["https://arxiv.org/abs/2601.07020", ""],
+  ["https://arxiv.org/abs/2601.16018", ""],
+  ["https://arxiv.org/abs/2609.15467", ""]
+ ]},
+ {"section": "Other lists", "items": [
+  ["https://github.com/kesimeg/awesome-turkish-language-models", "Larger list of Turkish models, datasets and papers"],
+  ["https://github.com/bilalabic/awesome-turkish-datasets", "Turkish datasets"],
+  ["https://github.com/atasoglu/awesome-turkish-vlm", "Turkish vision-language models"],
+  ["https://github.com/eruo005-dev/awesome-turkish-mcp", "Turkish MCP servers"]
+ ]}
+]
