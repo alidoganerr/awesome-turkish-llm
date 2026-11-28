@@ -105,6 +105,7 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 | [saidsurucu/yokatlas-mcp](https://github.com/saidsurucu/yokatlas-mcp) | YÖK Atlas university program data | MIT | 2026-07 |
 | [saidsurucu/literatur-mcp](https://github.com/saidsurucu/literatur-mcp) | Journal articles from DergiPark | MIT | 2026-04 |
 | [saidsurucu/yargi-mcp](https://github.com/saidsurucu/yargi-mcp) | Turkish legal databases | - | 2026-10 |
+| [alidoganerr/myk-mcp](https://github.com/alidoganerr/myk-mcp) | MYK national occupational standards and qualifications | MIT | 2026-11 |
 
 ## Skills and writing
 

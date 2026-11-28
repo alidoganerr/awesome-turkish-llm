@@ -75,7 +75,8 @@
   ["https://github.com/saidsurucu/ihale-mcp", "Government tenders"],
   ["https://github.com/saidsurucu/yokatlas-mcp", "YÖK Atlas university program data"],
   ["https://github.com/saidsurucu/literatur-mcp", "Journal articles from DergiPark"],
-  ["https://github.com/saidsurucu/yargi-mcp", "Turkish legal databases"]
+  ["https://github.com/saidsurucu/yargi-mcp", "Turkish legal databases"],
+  ["https://github.com/alidoganerr/myk-mcp", "MYK national occupational standards and qualifications"]
  ]},
  {"section": "Skills and writing", "items": [
   ["https://github.com/yucezerey/turkish-anti-ai-skill", "Finds AI patterns, translationese and spelling errors in Turkish text"],
