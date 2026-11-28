@@ -22,7 +22,7 @@
   ["https://huggingface.co/newmindai/Mursit-Large-TR-Retrieval", "Retrieval embeddings from newmindai"],
   ["https://huggingface.co/Trendyol/TY-ecomm-embed-multilingual-base-v1.2.0", "E-commerce embeddings, built on gte-multilingual"],
   ["https://huggingface.co/boun-tabilab/TabiBERT", "Encoder model from Boğaziçi University"],
-  ["https://huggingface.co/dbmdz/bert-base-turkish-cased", "Turkish BERT, the usual baseline"],
+  ["https://huggingface.co/dbmdz/bert-base-turkish-cased", "Turkish BERT"],
   ["https://huggingface.co/BAAI/bge-m3", "Multilingual embeddings that include Turkish"],
   ["https://huggingface.co/intfloat/multilingual-e5-large", "Multilingual embeddings that include Turkish"]
  ]},
@@ -32,7 +32,7 @@
   ["https://huggingface.co/facebook/mms-tts-tur", "Turkish text to speech from Meta's MMS"],
   ["https://huggingface.co/turkmedstt/whisper-large-v3-turkish-general", "Whisper large-v3 fine-tuned on Turkish"],
   ["https://huggingface.co/selimc/whisper-large-v3-turbo-turkish", "Whisper large-v3 turbo fine-tuned on Turkish"],
-  ["https://huggingface.co/openai/whisper-large-v3", "Multilingual speech recognition, the base of the two above"],
+  ["https://huggingface.co/openai/whisper-large-v3", "Multilingual speech recognition from OpenAI"],
   ["https://huggingface.co/spaces/ysdede/turkish_asr_leaderboard", "Compares Turkish speech recognition models"],
   ["https://huggingface.co/datasets/issai/Turkish_Speech_Corpus", "Turkish speech corpus"]
  ]},

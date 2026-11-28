@@ -36,7 +36,7 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 | [newmindai/Mursit-Large-TR-Retrieval](https://huggingface.co/newmindai/Mursit-Large-TR-Retrieval) | Retrieval embeddings from newmindai | apache-2.0 | 2026-01 |
 | [Trendyol/TY-ecomm-embed-multilingual-base-v1.2.0](https://huggingface.co/Trendyol/TY-ecomm-embed-multilingual-base-v1.2.0) | E-commerce embeddings, built on gte-multilingual | apache-2.0 | 2025-05 |
 | [boun-tabilab/TabiBERT](https://huggingface.co/boun-tabilab/TabiBERT) | Encoder model from Boğaziçi University | apache-2.0 | 2026-01 |
-| [dbmdz/bert-base-turkish-cased](https://huggingface.co/dbmdz/bert-base-turkish-cased) | Turkish BERT, the usual baseline | mit | 2025-06 |
+| [dbmdz/bert-base-turkish-cased](https://huggingface.co/dbmdz/bert-base-turkish-cased) | Turkish BERT | mit | 2025-06 |
 | [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) | Multilingual embeddings that include Turkish | mit | 2024-07 |
 | [intfloat/multilingual-e5-large](https://huggingface.co/intfloat/multilingual-e5-large) | Multilingual embeddings that include Turkish | mit | 2026-04 |
 
@@ -49,7 +49,7 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 | [facebook/mms-tts-tur](https://huggingface.co/facebook/mms-tts-tur) | Turkish text to speech from Meta's MMS | cc-by-nc-4.0 | 2023-09 |
 | [turkmedstt/whisper-large-v3-turkish-general](https://huggingface.co/turkmedstt/whisper-large-v3-turkish-general) | Whisper large-v3 fine-tuned on Turkish | apache-2.0 | 2026-06 |
 | [selimc/whisper-large-v3-turbo-turkish](https://huggingface.co/selimc/whisper-large-v3-turbo-turkish) | Whisper large-v3 turbo fine-tuned on Turkish | mit | 2025-03 |
-| [openai/whisper-large-v3](https://huggingface.co/openai/whisper-large-v3) | Multilingual speech recognition, the base of the two above | apache-2.0 | 2024-08 |
+| [openai/whisper-large-v3](https://huggingface.co/openai/whisper-large-v3) | Multilingual speech recognition from OpenAI | apache-2.0 | 2024-08 |
 | [ysdede/turkish_asr_leaderboard](https://huggingface.co/spaces/ysdede/turkish_asr_leaderboard) | Compares Turkish speech recognition models | - | 2026-06 |
 | [issai/Turkish_Speech_Corpus](https://huggingface.co/datasets/issai/Turkish_Speech_Corpus) | Turkish speech corpus | mit | 2025-02 |
 
