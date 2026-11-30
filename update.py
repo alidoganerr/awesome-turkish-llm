@@ -29,6 +29,10 @@ def get(url, headers=None):
         except urllib.error.HTTPError as exc:
             if exc.code in (404, 410) or attempt == 2:
                 raise
+            if exc.code == 429:
+                wait = exc.headers.get("Retry-After", "")
+                time.sleep(min(int(wait), 120) if wait.isdigit() else 20 * (attempt + 1))
+                continue
         except (OSError, http.client.HTTPException):
             if attempt == 2:
                 raise
@@ -119,12 +123,12 @@ def main(argv=None):
         for url, _ in section["items"]:
             try:
                 info[url] = lookup(url)
+                if info[url].get("archived"):
+                    problems.append("%s: archived" % url)
             except Exception as exc:
                 problems.append("%s: %s" % (url, exc))
-                continue
-            if info[url].get("archived"):
-                problems.append("%s: archived" % url)
-            time.sleep(0.3)
+            # arXiv asks for about three seconds between API calls
+            time.sleep(3 if "arxiv.org" in url else 0.3)
 
     for p in problems:
         print(p, file=sys.stderr)

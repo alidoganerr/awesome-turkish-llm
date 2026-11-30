@@ -5,6 +5,7 @@
   ["https://huggingface.co/ytu-ce-cosmos/Turkish-Llama-8b-DPO-v0.1", "8B Llama 3 model with DPO tuning"],
   ["https://huggingface.co/Trendyol/Trendyol-LLM-8B-T1", "8B, built on Qwen3"],
   ["https://huggingface.co/Trendyol/Trendyol-LLM-Asure-12B", "12B image and text model, built on Gemma 3"],
+  ["https://huggingface.co/Trendyol/Trendyol-Vision-Master", "Image and text model from Trendyol, built on Qwen3.5"],
   ["https://huggingface.co/vngrs-ai/Kumru-2B", "2B model from VNGRS"],
   ["https://huggingface.co/newmindai/Mecellem-Qwen3-1.7B-TR", "1.7B legal-domain model, built on Qwen3"],
   ["https://huggingface.co/AlicanKiraz0/Mizan-27B-Turkish-Legal-LLM-Q4_K_M-GGUF", "27B legal-domain model in GGUF, built on Qwen3.6"],
@@ -17,6 +18,7 @@
  {"section": "Embeddings and rerankers", "items": [
   ["https://huggingface.co/ytu-ce-cosmos/modernbert-tr-embed", "Sentence embeddings on a Turkish ModernBERT"],
   ["https://huggingface.co/ytu-ce-cosmos/modernbert-tr-reranker", "Reranker on the same ModernBERT"],
+  ["https://huggingface.co/ytu-ce-cosmos/modernbert-tr-base", "Base Turkish ModernBERT; the embed and reranker models above are built on it"],
   ["https://huggingface.co/ytu-ce-cosmos/turkish-e5-large", "Retrieval embeddings, built on multilingual E5"],
   ["https://huggingface.co/ytu-ce-cosmos/turkish-colbert", "ColBERT-style late-interaction retrieval"],
   ["https://huggingface.co/newmindai/Mursit-Large-TR-Retrieval", "Retrieval embeddings from newmindai"],
@@ -56,6 +58,7 @@
   ["https://huggingface.co/datasets/turkish-nlp-suite/InstrucTurca", "Turkish instruction data"],
   ["https://huggingface.co/datasets/CohereLabs/aya_dataset", "Human-written instructions in many languages, Turkish included"],
   ["https://huggingface.co/datasets/WiroAI/dolphin-r1-turkish", "Reasoning traces in Turkish"],
+  ["https://huggingface.co/datasets/alibayram/diyalog-dataset", "Synthetic multi-turn conversations in Turkish"],
   ["https://huggingface.co/datasets/Metin/WikiRAG-TR", "Questions over Turkish Wikipedia, for RAG"],
   ["https://huggingface.co/datasets/boun-tabi/squad_tr", "SQuAD in Turkish"],
   ["https://huggingface.co/datasets/mteb/turkish-rag-eval", "RAG evaluation set"]
@@ -98,6 +101,9 @@
   ["https://arxiv.org/abs/2508.16431", ""],
   ["https://arxiv.org/abs/2601.07020", ""],
   ["https://arxiv.org/abs/2601.16018", ""],
+  ["https://arxiv.org/abs/2606.18717", ""],
+  ["https://arxiv.org/abs/2608.25768", ""],
+  ["https://arxiv.org/abs/2608.26192", ""],
   ["https://arxiv.org/abs/2609.15467", ""]
  ]},
  {"section": "Other lists", "items": [

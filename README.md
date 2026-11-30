@@ -16,6 +16,7 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 | [ytu-ce-cosmos/Turkish-Llama-8b-DPO-v0.1](https://huggingface.co/ytu-ce-cosmos/Turkish-Llama-8b-DPO-v0.1) | 8B Llama 3 model with DPO tuning | llama3 | 2024-12 |
 | [Trendyol/Trendyol-LLM-8B-T1](https://huggingface.co/Trendyol/Trendyol-LLM-8B-T1) | 8B, built on Qwen3 | apache-2.0 | 2025-07 |
 | [Trendyol/Trendyol-LLM-Asure-12B](https://huggingface.co/Trendyol/Trendyol-LLM-Asure-12B) | 12B image and text model, built on Gemma 3 | gemma | 2026-02 |
+| [Trendyol/Trendyol-Vision-Master](https://huggingface.co/Trendyol/Trendyol-Vision-Master) | Image and text model from Trendyol, built on Qwen3.5 | cc-by-4.0 | 2026-08 |
 | [vngrs-ai/Kumru-2B](https://huggingface.co/vngrs-ai/Kumru-2B) | 2B model from VNGRS | apache-2.0 | 2025-09 |
 | [newmindai/Mecellem-Qwen3-1.7B-TR](https://huggingface.co/newmindai/Mecellem-Qwen3-1.7B-TR) | 1.7B legal-domain model, built on Qwen3 | apache-2.0 | 2026-01 |
 | [AlicanKiraz0/Mizan-27B-Turkish-Legal-LLM-Q4_K_M-GGUF](https://huggingface.co/AlicanKiraz0/Mizan-27B-Turkish-Legal-LLM-Q4_K_M-GGUF) | 27B legal-domain model in GGUF, built on Qwen3.6 | cc-by-nc-4.0 | 2026-08 |
@@ -31,6 +32,7 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 |---|---|---|---|
 | [ytu-ce-cosmos/modernbert-tr-embed](https://huggingface.co/ytu-ce-cosmos/modernbert-tr-embed) | Sentence embeddings on a Turkish ModernBERT | apache-2.0 | 2026-07 |
 | [ytu-ce-cosmos/modernbert-tr-reranker](https://huggingface.co/ytu-ce-cosmos/modernbert-tr-reranker) | Reranker on the same ModernBERT | apache-2.0 | 2026-07 |
+| [ytu-ce-cosmos/modernbert-tr-base](https://huggingface.co/ytu-ce-cosmos/modernbert-tr-base) | Base Turkish ModernBERT; the embed and reranker models above are built on it | apache-2.0 | 2026-07 |
 | [ytu-ce-cosmos/turkish-e5-large](https://huggingface.co/ytu-ce-cosmos/turkish-e5-large) | Retrieval embeddings, built on multilingual E5 | mit | 2025-12 |
 | [ytu-ce-cosmos/turkish-colbert](https://huggingface.co/ytu-ce-cosmos/turkish-colbert) | ColBERT-style late-interaction retrieval | mit | 2026-08 |
 | [newmindai/Mursit-Large-TR-Retrieval](https://huggingface.co/newmindai/Mursit-Large-TR-Retrieval) | Retrieval embeddings from newmindai | apache-2.0 | 2026-01 |
@@ -79,6 +81,7 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 | [turkish-nlp-suite/InstrucTurca](https://huggingface.co/datasets/turkish-nlp-suite/InstrucTurca) | Turkish instruction data | cc-by-sa-4.0 | 2024-08 |
 | [CohereLabs/aya_dataset](https://huggingface.co/datasets/CohereLabs/aya_dataset) | Human-written instructions in many languages, Turkish included | apache-2.0 | 2025-04 |
 | [WiroAI/dolphin-r1-turkish](https://huggingface.co/datasets/WiroAI/dolphin-r1-turkish) | Reasoning traces in Turkish | apache-2.0 | 2025-03 |
+| [alibayram/diyalog-dataset](https://huggingface.co/datasets/alibayram/diyalog-dataset) | Synthetic multi-turn conversations in Turkish | apache-2.0 | 2026-02 |
 | [Metin/WikiRAG-TR](https://huggingface.co/datasets/Metin/WikiRAG-TR) | Questions over Turkish Wikipedia, for RAG | apache-2.0 | 2024-08 |
 | [boun-tabi/squad_tr](https://huggingface.co/datasets/boun-tabi/squad_tr) | SQuAD in Turkish | cc-by-nc-nd-4.0 | 2025-08 |
 | [mteb/turkish-rag-eval](https://huggingface.co/datasets/mteb/turkish-rag-eval) | RAG evaluation set | cc-by-sa-4.0 | 2026-10 |
@@ -133,6 +136,9 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 | [Cetvel: A Unified Benchmark for Evaluating Language Understanding, Generation and Cultural Capacity of LLMs for Turkish](https://arxiv.org/abs/2508.16431) | 2025-08 |
 | [TurkBench: A Benchmark for Evaluating Turkish Large Language Models](https://arxiv.org/abs/2601.07020) | 2026-01 |
 | [Mecellem Models: Turkish Models Trained from Scratch and Continually Pre-trained for the Legal Domain](https://arxiv.org/abs/2601.16018) | 2026-01 |
+| [Morpheus: A Morphology-Aware Neural Tokenizer and Word Embedder for Turkish](https://arxiv.org/abs/2606.18717) | 2026-06 |
+| [MoganBert-TR: A Turkish Encoder Foundation Model Trained from Scratch with a CLM-to-MLM Curriculum](https://arxiv.org/abs/2608.25768) | 2026-08 |
+| [Comparing Chunking and Embedding Strategies for Turkish RAG Systems](https://arxiv.org/abs/2608.26192) | 2026-08 |
 | [Turkish MMLU Pro: Traceable Option Augmentation and Its Validity Limits in Turkish Multiple-Choice Evaluation](https://arxiv.org/abs/2609.15467) | 2026-09 |
 
 ## Other lists
