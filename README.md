@@ -51,6 +51,8 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 | [facebook/mms-tts-tur](https://huggingface.co/facebook/mms-tts-tur) | Turkish text to speech from Meta's MMS | cc-by-nc-4.0 | 2023-09 |
 | [turkmedstt/whisper-large-v3-turkish-general](https://huggingface.co/turkmedstt/whisper-large-v3-turkish-general) | Whisper large-v3 fine-tuned on Turkish | apache-2.0 | 2026-06 |
 | [selimc/whisper-large-v3-turbo-turkish](https://huggingface.co/selimc/whisper-large-v3-turbo-turkish) | Whisper large-v3 turbo fine-tuned on Turkish | mit | 2025-03 |
+| [turkish-sa-asr/bitig-large-v1.0](https://huggingface.co/turkish-sa-asr/bitig-large-v1.0) | Whisper large-v3 fine-tuned on Turkish, with a faster-whisper build | apache-2.0 | 2026-11 |
+| [mihuai/turkish-stt-66m-v2](https://huggingface.co/mihuai/turkish-stt-66m-v2) | 66M streaming speech recognition that runs on CPU, Zipformer with sherpa-onnx | other | 2026-11 |
 | [openai/whisper-large-v3](https://huggingface.co/openai/whisper-large-v3) | Multilingual speech recognition from OpenAI | apache-2.0 | 2024-08 |
 | [ysdede/turkish_asr_leaderboard](https://huggingface.co/spaces/ysdede/turkish_asr_leaderboard) | Compares Turkish speech recognition models | - | 2026-06 |
 | [issai/Turkish_Speech_Corpus](https://huggingface.co/datasets/issai/Turkish_Speech_Corpus) | Turkish speech corpus | mit | 2025-02 |
@@ -90,8 +92,8 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 
 | Name | What it is | License | Updated |
 |---|---|---|---|
-| [ahmetaa/zemberek-nlp](https://github.com/ahmetaa/zemberek-nlp) | Java NLP toolkit for Turkish | see repo | 2026-11 |
-| [obulat/zeyrek](https://github.com/obulat/zeyrek) | Morphological analyzer for Python, ported from Zemberek | MIT | 2026-11 |
+| [ahmetaa/zemberek-nlp](https://github.com/ahmetaa/zemberek-nlp) | Java NLP toolkit for Turkish | see repo | 2026-12 |
+| [obulat/zeyrek](https://github.com/obulat/zeyrek) | Morphological analyzer for Python, ported from Zemberek | MIT | 2026-12 |
 | [vngrs-ai/vnlp](https://github.com/vngrs-ai/vnlp) | Python NLP tools from VNGRS | AGPL-3.0 | 2025-09 |
 | [StarlangSoftware/TurkishMorphologicalAnalysis](https://github.com/StarlangSoftware/TurkishMorphologicalAnalysis) | Morphological analysis, with ports to several languages | GPL-3.0 | 2026-06 |
 | [turkish-nlp-suite/turkish-spacy-models](https://github.com/turkish-nlp-suite/turkish-spacy-models) | spaCy pipelines for Turkish | CC-BY-SA-4.0 | 2025-11 |
@@ -108,7 +110,7 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 | [saidsurucu/yokatlas-mcp](https://github.com/saidsurucu/yokatlas-mcp) | YÖK Atlas university program data | MIT | 2026-07 |
 | [saidsurucu/literatur-mcp](https://github.com/saidsurucu/literatur-mcp) | Journal articles from DergiPark | MIT | 2026-04 |
 | [saidsurucu/yargi-mcp](https://github.com/saidsurucu/yargi-mcp) | Turkish legal databases | - | 2026-10 |
-| [alidoganerr/myk-mcp](https://github.com/alidoganerr/myk-mcp) | MYK national occupational standards and qualifications | MIT | 2026-11 |
+| [alidoganerr/myk-mcp](https://github.com/alidoganerr/myk-mcp) | MYK national occupational standards and qualifications | MIT | 2026-12 |
 
 ## Skills and writing
 
@@ -116,13 +118,13 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 |---|---|---|---|
 | [yucezerey/turkish-anti-ai-skill](https://github.com/yucezerey/turkish-anti-ai-skill) | Finds AI patterns, translationese and spelling errors in Turkish text | MIT | 2026-11 |
 | [bushrabeg/turkce-humanizer](https://github.com/bushrabeg/turkce-humanizer) | Claude skill that removes AI patterns from Turkish text | MIT | 2026-08 |
-| [oguzhankayan/turkish-native](https://github.com/oguzhankayan/turkish-native) | Skill for natural Turkish without translationese | MIT | 2026-10 |
+| [oguzhankayan/turkish-native](https://github.com/oguzhankayan/turkish-native) | Skill for natural Turkish without translationese | MIT | 2026-12 |
 | [saidsurucu/turkce-imla-skill](https://github.com/saidsurucu/turkce-imla-skill) | Spelling and grammar check | MIT | 2026-03 |
 | [saidsurucu/dergipark-skill](https://github.com/saidsurucu/dergipark-skill) | Search DergiPark | MIT | 2026-07 |
 | [saidsurucu/trdizin-skill](https://github.com/saidsurucu/trdizin-skill) | Search TR Dizin | MIT | 2026-06 |
 | [komunite/kalfa](https://github.com/komunite/kalfa) | Claude Code agents and skills in Turkish | MIT | 2026-04 |
 | [alidoganerr/yapay-zeka-turkcesi](https://github.com/alidoganerr/yapay-zeka-turkcesi) | Guide to AI patterns in Turkish writing, with examples | CC-BY-4.0 | 2026-11 |
-| [alidoganerr/tells](https://github.com/alidoganerr/tells) | CLI that flags AI writing patterns in English and Turkish | MIT | 2026-11 |
+| [alidoganerr/tells](https://github.com/alidoganerr/tells) | CLI that flags AI writing patterns in English and Turkish | MIT | 2026-12 |
 
 ## Papers
 
@@ -146,7 +148,7 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 | Name | What it is | License | Updated |
 |---|---|---|---|
 | [kesimeg/awesome-turkish-language-models](https://github.com/kesimeg/awesome-turkish-language-models) | Larger list of Turkish models, datasets and papers | - | 2026-11 |
-| [bilalabic/awesome-turkish-datasets](https://github.com/bilalabic/awesome-turkish-datasets) | Turkish datasets | CC-BY-4.0 | 2026-11 |
+| [bilalabic/awesome-turkish-datasets](https://github.com/bilalabic/awesome-turkish-datasets) | Turkish datasets | CC-BY-4.0 | 2026-12 |
 | [atasoglu/awesome-turkish-vlm](https://github.com/atasoglu/awesome-turkish-vlm) | Turkish vision-language models | MIT | 2025-07 |
 | [eruo005-dev/awesome-turkish-mcp](https://github.com/eruo005-dev/awesome-turkish-mcp) | Turkish MCP servers | see repo | 2026-06 |
 
