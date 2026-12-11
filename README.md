@@ -51,10 +51,11 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 | [facebook/mms-tts-tur](https://huggingface.co/facebook/mms-tts-tur) | Turkish text to speech from Meta's MMS | cc-by-nc-4.0 | 2023-09 |
 | [turkmedstt/whisper-large-v3-turkish-general](https://huggingface.co/turkmedstt/whisper-large-v3-turkish-general) | Whisper large-v3 fine-tuned on Turkish | apache-2.0 | 2026-06 |
 | [selimc/whisper-large-v3-turbo-turkish](https://huggingface.co/selimc/whisper-large-v3-turbo-turkish) | Whisper large-v3 turbo fine-tuned on Turkish | mit | 2025-03 |
-| [turkish-sa-asr/bitig-large-v1.0](https://huggingface.co/turkish-sa-asr/bitig-large-v1.0) | Whisper large-v3 fine-tuned on Turkish, with a faster-whisper build | apache-2.0 | 2026-11 |
+| [turkish-sa-asr/bitig-large-v1.0](https://huggingface.co/turkish-sa-asr/bitig-large-v1.0) | Whisper large-v3 fine-tuned on Turkish, with a faster-whisper build | apache-2.0 | 2026-12 |
 | [mihuai/turkish-stt-66m-v2](https://huggingface.co/mihuai/turkish-stt-66m-v2) | 66M streaming speech recognition that runs on CPU, Zipformer with sherpa-onnx | other | 2026-11 |
 | [openai/whisper-large-v3](https://huggingface.co/openai/whisper-large-v3) | Multilingual speech recognition from OpenAI | apache-2.0 | 2024-08 |
 | [ysdede/turkish_asr_leaderboard](https://huggingface.co/spaces/ysdede/turkish_asr_leaderboard) | Compares Turkish speech recognition models | - | 2026-06 |
+| [alidoganerr/turkish-wer](https://github.com/alidoganerr/turkish-wer) | Word error rate for Turkish speech recognition, split by where the errors come from | MIT | 2026-12 |
 | [issai/Turkish_Speech_Corpus](https://huggingface.co/datasets/issai/Turkish_Speech_Corpus) | Turkish speech corpus | mit | 2025-02 |
 
 ## Benchmarks and leaderboards
@@ -71,6 +72,7 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 | [bezir/IFEval_tr](https://huggingface.co/datasets/bezir/IFEval_tr) | IFEval in Turkish | apache-2.0 | 2024-08 |
 | [CohereLabs/Global-MMLU](https://huggingface.co/datasets/CohereLabs/Global-MMLU) | MMLU in many languages, Turkish included | apache-2.0 | 2025-08 |
 | [saidsurucu/TRLawBench](https://github.com/saidsurucu/TRLawBench) | Questions on Turkish law | - | 2026-07 |
+| [alidoganerr/turkic-token-tax](https://github.com/alidoganerr/turkic-token-tax) | How many more tokens Turkish and other Turkic languages take than English, per tokenizer | MIT | 2026-12 |
 
 ## Datasets
 

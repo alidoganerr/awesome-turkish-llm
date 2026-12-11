@@ -38,6 +38,7 @@
   ["https://huggingface.co/mihuai/turkish-stt-66m-v2", "66M streaming speech recognition that runs on CPU, Zipformer with sherpa-onnx"],
   ["https://huggingface.co/openai/whisper-large-v3", "Multilingual speech recognition from OpenAI"],
   ["https://huggingface.co/spaces/ysdede/turkish_asr_leaderboard", "Compares Turkish speech recognition models"],
+  ["https://github.com/alidoganerr/turkish-wer", "Word error rate for Turkish speech recognition, split by where the errors come from"],
   ["https://huggingface.co/datasets/issai/Turkish_Speech_Corpus", "Turkish speech corpus"]
  ]},
  {"section": "Benchmarks and leaderboards", "items": [
@@ -50,7 +51,8 @@
   ["https://huggingface.co/datasets/ytu-ce-cosmos/gpqa-extended_tr", "GPQA extended in Turkish"],
   ["https://huggingface.co/datasets/bezir/IFEval_tr", "IFEval in Turkish"],
   ["https://huggingface.co/datasets/CohereLabs/Global-MMLU", "MMLU in many languages, Turkish included"],
-  ["https://github.com/saidsurucu/TRLawBench", "Questions on Turkish law"]
+  ["https://github.com/saidsurucu/TRLawBench", "Questions on Turkish law"],
+  ["https://github.com/alidoganerr/turkic-token-tax", "How many more tokens Turkish and other Turkic languages take than English, per tokenizer"]
  ]},
  {"section": "Datasets", "items": [
   ["https://huggingface.co/datasets/ytu-ce-cosmos/Cosmos-Turkish-Corpus-v1.0", "Turkish pretraining corpus"],
